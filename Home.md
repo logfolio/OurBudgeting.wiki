@@ -13,5 +13,7 @@
 
 [✏️ 기술 검토 과정](Tech-Planning)
 
+[🙌 그라운드 룰](Ground-Rule)
+
 <br>
 <br>
