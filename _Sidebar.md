@@ -1,5 +1,6 @@
 # 📚 Wiki Menu
 
 - [홈](Home)
-- [프로젝트 소개](Project-Overview)
 - [팀 규칙](Ground-Rule)
+- [기술 공유](Dev-Wiki)
+- [회의록](Planning-Notes)
