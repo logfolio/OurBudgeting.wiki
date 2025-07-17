@@ -97,14 +97,14 @@
 
 ### 7월 17일 목
 
-**Github**
+**Github 관련**
 - Project 생성 
 - MileStone 생성
 - issue 생성
 - label 수정
 - 첫번째 커밋 생성(Co-author)
 
-**커밋 메세지 컨벤션**  
+**커밋 메세지 컨벤션 정하기**  
 - [커밋 메세지 컨벤션](컨벤션)  
 
 **기술 및 구현 가능성 검토**
@@ -113,6 +113,8 @@
 - 민환: Custom Calendar
 
 **다음 회의**
-- label과 Type 
+- label과 Type
+- 진행상황 공유
+- Daily Scrum
 
  <br>
