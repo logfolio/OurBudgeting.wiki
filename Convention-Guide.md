@@ -13,7 +13,6 @@
 | chore     | 빌드/패키지 매니저 설정                   |
 | perf      | 성능 개선                                 |
 | ci        | CI/CD 설정 및 스크립트 변경               |
-| build     | 빌드 시스템 관련 변경 (webpack, vite 등)   |
 
 <br>
 
