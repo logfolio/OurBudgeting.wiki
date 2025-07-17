@@ -113,8 +113,9 @@
 - 민환: Custom Calendar
 
 **다음 회의**
-- label과 Type
-- 진행상황 공유
-- Daily Scrum
+- label과 Type  
+- 진행상황 공유  
+- Daily Scrum  
+
 
  <br>
