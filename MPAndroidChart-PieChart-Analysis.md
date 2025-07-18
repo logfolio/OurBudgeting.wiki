@@ -1,7 +1,8 @@
 # MPAndroidChart의 PieChart 분석기
 
 ## 1. 개요
-MpAndroidChart 라이브러리의 PieChart 기능을 분석
+MpAndroidChart 라이브러리의 PieChart 기능을 분석한 글입니다.
+[블로그에 작성한 글](https://sfida.tistory.com/166)을 요약하였습니다.
 
 **MPAndroidChart를 이용하면서 불편한 점**
  - 색상 누락
