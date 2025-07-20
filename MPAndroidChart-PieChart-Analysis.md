@@ -240,6 +240,8 @@ PieEntry 같은 세부 차트는 Entry를 상속받는다.
 Entry는 x만 초기화한 후, y의 초기화는 BaseEntry로 위임하였다.
 <br>
 이렇게 캡슐화와 책임분리를 했다고 생각한다.
+<br> <br>
+<img width="474" height="858" alt="image" src="https://github.com/user-attachments/assets/1195d192-0283-4883-9d83-05a727d107e1" />
 <br>
 <br>
 
@@ -309,6 +311,8 @@ protected void onDraw(Canvas canvas) {
 `calcAngles()` : 각 데이터 조각이 차지할 각도 계산
 <br>
 `getMarkerPosition()` : 터치된 조각의 마커 위치 계산
+<br> <br>
+<img width="516" height="858" alt="image" src="https://github.com/user-attachments/assets/3a7688d8-3ec1-44aa-929a-af5303b99e01" />
 <br>
 <br>
 
@@ -411,6 +415,9 @@ public PieChartRenderer(PieChart chart, ChartAnimator animator,
 DataRender는 페인트, 애니메이션 값, 그리기 기능의 공통 로직을 제공한다.
 <br>
 마지막으로 PieChartRenderer는 파이차트 전용 페인트, 비트맵, 실게 그리기를 구현한다.
+<br> <br>
+<img width="507" height="863" alt="image" src="https://github.com/user-attachments/assets/7c019ab1-4ad1-4708-8db7-078c412e40c9" />
+
 <br>
 <br>
 
@@ -426,6 +433,7 @@ DataRender는 페인트, 애니메이션 값, 그리기 기능의 공통 로직�
 
 
 [블로그 글](https://sfida.tistory.com/167)
- 
+<br>
+
 [실습 GitHub Repository](https://github.com/Meezzi/custom-pie-chart-android)
 
