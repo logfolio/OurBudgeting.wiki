@@ -122,8 +122,8 @@
 ### 7월 18일 금
 
 **Custom UI에 대한 기술검토 및 공유**
-- 민지: PieChart에 대한 기술 검토 및 기술 공유
-- 규현: LineChart에 대한 기술 검토 및 기술 공유
-- 민환: Calendar에 대한 기술 검토 및 기술 공유
+- 민지: [PieChart에 대한 기술 검토 및 기술 공유](Custom-PieChart)
+- 규현: [LineChart에 대한 기술 검토 및 기술 공유](Custom-LineChart)
+- 민환: [Calendar에 대한 기술 검토 및 기술 공유](Custom-Calendar)
 
 
