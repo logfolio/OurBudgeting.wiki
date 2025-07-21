@@ -1,10 +1,11 @@
 ## 라이브러리를 사용한 LineChart에 대하여
+  
 -  안드로이드에 Line Chart를 구현하기 위해서는 MpAndroidLineChart 라는 라이브러리가 가장 유명하면서 많이 사용됩니다.
 - 이 라이브러리를 사용하여 구현한 결과 추상화된 코드 내부의 코드가 Canvas와 drawText() 등의 함수로 이루어진 것을 확인하였습니다.
 
 ## 라이브러리를 사용하지 않은 Custom LineChart를 만들어보자.
 
-<img width="773" height="520" alt="Image" src="https://github.com/user-attachments/assets/5d4663ae-e7d8-4240-a134-f2952c5f75f7" />
+<img width="650" height="400" alt="Image" src="https://github.com/user-attachments/assets/5d4663ae-e7d8-4240-a134-f2952c5f75f7" />
 
 - 위와 같이 외부 라이브러리를 이용하면 구현하는 면에서 원리보다는 추상화된 설정을 입력하는 방식으로 더 간단하게 구현할 수 있습니다.  하지만 어떻게 추상화가 이루어진 몇개의 설정으로 line chart가 구현될 수 있는지를 학습하고자, 라이브러리를 지원하지 않는 커스텀 UI를 구현해야할 경우를 대비해 직접 디자인 해보았습니다.
 
@@ -25,7 +26,7 @@
 - 화면은 전체를 차지하도록 구현하였습니다.
 
 1.
-<img width="823" height="528" alt="Image" src="https://github.com/user-attachments/assets/6cb3159f-d698-49a2-9ff7-7182816ae3b7" /> 
+<img width="650" height="400" alt="Image" src="https://github.com/user-attachments/assets/6cb3159f-d698-49a2-9ff7-7182816ae3b7" /> 
 
 - val spacing - 화면 바닥에서 부터 x축과 y축을 얼마나 떨어뜨릴 건지 정하는 변수입니다.
 - graphColor, transparentGraphColor 변수를 사용하여, 그래프 색상과 그래프를 채울 투명도가 적용된 색상을 적용합니다.
@@ -47,7 +48,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 - remember(key)와 같이 키를 명시적으로 지정하면, 해당 키의 값이 변경될 때만 remember 블록 내부의 계산이 다시 실행되도록 하여, data 변경으로 인해 컴포저블 전체가 재구성되더라도 density와 같은 특정 키가 변하지 않았다면 해당 remember 블록의 재계산을 건너뛰는 기능이 가능합니다.
 
 2.
-<img width="823" height="381" alt="Image" src="https://github.com/user-attachments/assets/4f898911-dbf4-4b7a-9313-9a4af074ec07" />
+<img width="650" height="300" alt="Image" src="https://github.com/user-attachments/assets/4f898911-dbf4-4b7a-9313-9a4af074ec07" />
 <img width="150" height="300" alt="Image" src="https://github.com/user-attachments/assets/0086798d-9aeb-4eae-a713-1e79b5ff4570" /> 
 <img width="150" height="300" alt="Image" src="https://github.com/user-attachments/assets/98e81919-0203-4eb2-b158-610d2c9a8aeb" />
 
@@ -68,7 +69,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 
 3. 
 
-<img width="823" height="381" alt="Image" src="https://github.com/user-attachments/assets/c66a029d-c6a3-4a5d-96a9-870fe3012b7c" />
+<img width="650" height="300" alt="Image" src="https://github.com/user-attachments/assets/c66a029d-c6a3-4a5d-96a9-870fe3012b7c" />
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/21fb07be-e148-4c6e-ae0c-79da3e3a322c" /> 
 
 - y축 라벨 그리는 부분에서는 ratio, yPos가 다르게 구현이 되는데, ratio는 최대와 최소의 범위 중 순회하는 데이터가 얼마만큼 차지하느냐를 정하고 있습니다. ( 예를 들면 0 ~ 1.0 까지의 비율로 나타나게 됩니다. ),
@@ -139,6 +140,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 - 파랑선 - lineTo(spacing, size.height - spacing)
 - 초록선 - close()
 
-
+## Source Code
+- You can check source code [here](https://github.com/0508gyhun/Custom-LineChart_android)
 
 
