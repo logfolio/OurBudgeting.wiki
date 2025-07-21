@@ -84,7 +84,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 
 4.
 
-<img width="823" height="284" alt="Image" src="https://github.com/user-attachments/assets/1f0fd06c-bc60-40b4-95e6-60c35227de81" />
+<img width="550" height="284" alt="Image" src="https://github.com/user-attachments/assets/1f0fd06c-bc60-40b4-95e6-60c35227de81" />
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/de973e6c-fe45-4641-a45c-678a8bbadfe1" /> 
 
 - 그리드 선이라는 것은 line chart에 그려지는 보조선을 의미합니다.
@@ -95,7 +95,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 
 5.
 
-<img width="823" height="257" alt="Image" src="https://github.com/user-attachments/assets/7555577a-2899-4fe5-8ded-cebb673a22b1" /> 
+<img width="550" height="257" alt="Image" src="https://github.com/user-attachments/assets/7555577a-2899-4fe5-8ded-cebb673a22b1" /> 
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/9e4cab5e-2be0-4cdd-83d8-843df07e53e6" />
 
 - 데이터를 순환하면서 순서와 간격을 곱한 만큼의 x좌표를 갖게 됩니다. 
@@ -103,7 +103,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 
 6.
 
-<img width="823" height="547" alt="Image" src="https://github.com/user-attachments/assets/3e117173-e14a-4ece-990f-557b715b9c91" />
+<img width="550" height="547" alt="Image" src="https://github.com/user-attachments/assets/3e117173-e14a-4ece-990f-557b715b9c91" />
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/9e49f0c2-1185-41fb-a8b1-961ecc269b1a" /> 
 
 - 이제 x축, y축, 그리드 선을 모두 그렸으니 데이터를 연결합니다.
