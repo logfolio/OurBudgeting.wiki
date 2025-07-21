@@ -48,7 +48,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 - remember(key)와 같이 키를 명시적으로 지정하면, 해당 키의 값이 변경될 때만 remember 블록 내부의 계산이 다시 실행되도록 하여, data 변경으로 인해 컴포저블 전체가 재구성되더라도 density와 같은 특정 키가 변하지 않았다면 해당 remember 블록의 재계산을 건너뛰는 기능이 가능합니다.
 
 2.
-<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4f898911-dbf4-4b7a-9313-9a4af074ec07" />
+<img width="550" height="300" alt="Image" src="https://github.com/user-attachments/assets/4f898911-dbf4-4b7a-9313-9a4af074ec07" />
 <img width="150" height="300" alt="Image" src="https://github.com/user-attachments/assets/0086798d-9aeb-4eae-a713-1e79b5ff4570" /> 
 <img width="150" height="300" alt="Image" src="https://github.com/user-attachments/assets/98e81919-0203-4eb2-b158-610d2c9a8aeb" />
 
