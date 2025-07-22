@@ -9,6 +9,7 @@
 | 25.07.16 (수) | 1주차 커스텀 UI에 대한 구현 가능성 검토 및, 기술 공유 준비|  
 | 25.07.17 (목) | Github Project,issue,MileStone,label 생성, 첫번째 커밋 생성, 기술 공유 준비,커밋 메세지 컨벤션 | 
 | 25.07.18 (금) | Custom LineChart, PieChart, Calendar에 대한 기술검토 및 발표, 피드백 반영 |  
+| 25.07.22 (화) | Firebase 연동 및 폴더 구조 |  
  
 
 ### 7월 10일 목
@@ -125,6 +126,18 @@
 - 민지: [MpAndroid PieChart에 대한 분석](MPAndroidChart-PieChart-Analysis), [PieChart에 대한 기술 검토 및 기술 공유](Custom-PieChart)
 - 규현: [LineChart에 대한 기술 검토 및 기술 공유](Custom-LineChart)
 - 민환: [Calendar에 대한 기술 검토 및 기술 공유](Custom-Calendar)
+
+### 7월 22일 화
+
+**Firebase 연동**  
+- Firebase Library 추가  
+- Firebase SHA 지문 추가  
+
+**폴더 구조**  
+- 
+
+** 다음날 공유하고 싶은 내용**  
+- Hilt vs Koin 의존성 주입 
 
 **팀원 피드백 공유 및 반영**
 
