@@ -18,7 +18,7 @@
   - Scaffold: 날짜/요일 표 형식으로 표시, 날짜 클릭 처리를 위한 콜백 전달
   - Day: 개별 날짜 셀 표시
 
-**개인 저장소***
+**개인 저장소**  
 [ChoCalendar](https://github.com/mandol96/ChoCalendar)
 
 참고한 라이브러리 
