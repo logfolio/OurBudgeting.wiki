@@ -8,3 +8,6 @@
 
 # 🔧 Dev
 - [기술 공유](Dev-Wiki)
+
+# 📝 Plans
+- [DailySrcum 및 주간 계획](DailyScrum-and-Weekly-plans)
