@@ -1,0 +1,26 @@
+# 📅 Week 1 - Daily Scrum
+
+## 🔖 기간
+2025.07.21 ~ 2025.7.25
+
+<br>
+
+## ✅ 이번 주 목표
+- 통계 화면 구현, Firebase 연동
+- 자산 관리 화면 구현
+
+<br>
+
+## 🗂 스크럼 기록
+
+### 📌 7/21 스크럼  
+| 이름 | 오늘 할 일 | 추가 공부 | 회고 |
+| --- | --- | --- | --- |
+| 강민지 | 통계 화면 UI 구현 | [아키텍처 구성요소 UI 레이어까지](https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-1?_gl=1*1p1l713*_up*MQ..*_ga*MTIzNTIyMTY2OS4xNzUzMDU5OTE1*_ga_6HH9YJMN9M*czE3NTMwNTk5MTQkbzEkZzAkdDE3NTMwNTk5MTQkajYwJGwwJGgxNDYwNDM5NzU4) | K: Custom PieChart를 구현한 것<br>P: ViewModel의 상태 관리 학습 필요<br>T: ViewModel 코드랩 학습 |
+| 이규현 | Wiki 기술공유 정리, 자산관리 화면 구현시작 | [추가 공부]( https://developer.android.com/codelabs/jetpack-compose-basics) |  |
+| 조민환 |  |  |  |
+
+<br>
+
+### 📌 7/22 스크럼  
+
