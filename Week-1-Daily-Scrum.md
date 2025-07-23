@@ -18,7 +18,7 @@
 | 이름 | 오늘 할 일 | 추가 공부 | 회고 |
 | --- | --- | --- | --- |
 | 강민지 | 통계 화면 UI 구현 | [아키텍처 구성요소 UI 레이어까지](https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-1?_gl=1*1p1l713*_up*MQ..*_ga*MTIzNTIyMTY2OS4xNzUzMDU5OTE1*_ga_6HH9YJMN9M*czE3NTMwNTk5MTQkbzEkZzAkdDE3NTMwNTk5MTQkajYwJGwwJGgxNDYwNDM5NzU4) | K: Custom PieChart를 구현한 것<br>P: ViewModel의 상태 관리 학습 필요<br>T: ViewModel 코드랩 학습 |
-| 이규현 | Wiki 기술공유 정리, 자산관리 화면 구현시작 | [추가 공부]( https://developer.android.com/codelabs/jetpack-compose-basics) |  |
+| 이규현 | Wiki 기술공유 정리, 자산관리 화면 구현시작 | [jetpack compose 기초 codelab]( https://developer.android.com/codelabs/jetpack-compose-basics)| K: Custom Line chart 구현 <br>P: compose 기초 부족 <br>T: 코드랩 학습 | 
 | 조민환 |  |  |  |
 
 <br>
@@ -27,7 +27,7 @@
 | 이름 | 오늘 할 일 | 추가 공부 | 회고 |
 | --- | --- | --- | --- |
 | 강민지 |  |  |  |
-| 이규현 |  |  |  |
+| 이규현 | Custom TwoLineChart 구현 및 compose 기초 |[jetpack compose 기초 codelab]( https://developer.android.com/codelabs/jetpack-compose-basics)|  K: Custom TwoLineChart 구현 <br>P: compose 기초 부족 <br>T: 코드랩 학습  |
 | 조민환 | 캘린더 구현 | Hilt vs Koin 비교 |  |
 <br>
 
@@ -35,3 +35,4 @@
 | 이름 | 오늘 할 일 | 추가 공부 | 회고 |
 | --- | --- | --- | --- |
 | 강민지 | 통계 화면 UI 구현 | Hilt vs Koin 비교 |  |
+| 이규현 | 자산관리 화면 UI 구현 | Hilt vs Koin 비교,[jetpackcompose layout 학습](https://developer.android.com/codelabs/jetpack-compose-layouts?) |
