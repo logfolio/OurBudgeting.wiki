@@ -28,7 +28,7 @@
 | --- | --- | --- | --- |
 | 강민지 | Firebase 연동 | [Compose의 ViewModel 상태](https://developer.android.com/codelabs/basic-android-kotlin-compose-viewmodel-and-state?hl=ko&continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fandroid-basics-compose-unit-4-pathway-1%3F_gl%3D1*1p1l713*_up*MQ..*_ga*MTIzNTIyMTY2OS4xNzUzMDU5OTE1*_ga_6HH9YJMN9M*czE3NTMwNTk5MTQkbzEkZzAkdDE3NTMwNTk5MTQkajYwJGwwJGgxNDYwNDM5NzU4%26hl%3Dko%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fbasic-android-kotlin-compose-viewmodel-and-state#0) | K: Firebase 연동후 정상적으로 데이터를 불러와진 것<br>P: android.gms 패키지를 찾을 수 없다는 오류 발생, 여러 방법을 시도해봤지만 오류가 사라지지 않음<br>T: 이슈 공유 |
 | 이규현 | Custom TwoLineChart 구현 및 compose 기초 |[jetpack compose 기초 codelab]( https://developer.android.com/codelabs/jetpack-compose-basics)|  K: Custom TwoLineChart 구현 <br>P: compose 기초 부족 <br>T: 코드랩 학습  |
-| 조민환 | 캘린더 구현 | Hilt vs Koin 비교 | K: CalendarHeader 구현 <br>P: LocalDate, Clock 대체 <br>T: LocalDate, Clock 대체 찾아보기 |
+| 조민환 | 캘린더 구현 | Hilt vs Koin 비교 | | K: CalendarHeader 구현 <br>P: LocalDate, Clock 대체 <br>T: LocalDate, Clock 대체 찾아보기 |
 <br>
 
 ### 📌 7/23 스크럼  
