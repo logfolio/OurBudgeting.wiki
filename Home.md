@@ -31,18 +31,3 @@
 ### **가계부 쓰고 가게**와 함께 만들어보세요.
 
 <br>
-
-## 📚 문서 바로가기
-
-[📒 회의록](Planning-Notes)
-
-[📅 데일리 스크럼](Daily-Scrum)
-
-[📝 기능 명세서](Feature-Specification)
-
-[✏️ 기술 검토 과정](Tech-Planning)
-
-[🙌 그라운드 룰](Ground-Rule)
-
-<br>
-<br>
