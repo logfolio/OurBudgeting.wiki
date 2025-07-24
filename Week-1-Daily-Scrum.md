@@ -30,15 +30,29 @@
 | 이규현 | Custom TwoLineChart 구현 및 compose 기초 |[jetpack compose 기초 codelab]( https://developer.android.com/codelabs/jetpack-compose-basics)|  K: Custom TwoLineChart 구현 <br>P: compose 기초 부족 <br>T: 코드랩 학습  |  
 | 조민환 | 캘린더 구현 | Hilt vs Koin 비교 | K: CalendarHeader 구현 <br>P: LocalDate, Clock 대체 <br>T: LocalDate, Clock 대체 찾아보기 |
 
+<br>
+
 ### 📌 7/23 스크럼  
 | 이름 | 오늘 할 일 | 추가 공부 | 회고 |
 | --- | --- | --- | --- |
-| 강민지 | 통계 화면 UI 구현 | Hilt vs Koin 비교 |  |
+| 강민지 | 통계 화면 UI 구현 | Hilt vs Koin 비교 | K: 좀 더 분발하자.<br>P: 버전을 올려도 오류가 사라지지 않음, kotlin이나 apg 버전을 올릴 땐 상의를 하고 올리자.<br>T: 팀 협업이기에 다른 사람의 작업에 영향을 미칠 수 있는 것은 상의하기 |
 | 이규현 | 자산관리 화면 UI 구현 | Hilt vs Koin 비교,[jetpackcompose layout 학습](https://developer.android.com/codelabs/jetpack-compose-layouts?) |
 | 조민환 | 커스텀 캘린더 | LocalDate |  K: 라이브러리 삭제로 인한 코드 전면 수정 구현 <br>P: midSdk 버전 26으로 올림<br>T: minSdk 올리는 이유, 다른 방법 |
 
+<br>
+
+### 📌 7/24 스크럼  
 | 이름 | 오늘 할 일 | 추가 공부 | 회고 |
 | --- | --- | --- | --- |
-| 강민지 | 통계 화면 UI 구현 완료 | Compose, xml 차이 |  |
+| 강민지 | 통계 화면 UI 구현 완료 | Compose, xml 차이 | K: 파이차트 완료<br>P: 그 외 각 항목당 금액이 얼마인지 못한 것<br>T: 시간을 밀도있게 쓸 것 |
+| 이규현 |  |  |  |
+| 조민환 | 캘린더 날짜표시, 이벤트 표시 |  |  |
+
+<br>
+
+### 📌 7/25 스크럼  
+| 이름 | 오늘 할 일 | 추가 공부 | 회고 |
+| --- | --- | --- | --- |
+| 강민지 | 데모, 홈 화면 추가 회의 및 일정 조정 | 공부한 것 문서화 |  |
 | 이규현 |  |  |  |
 | 조민환 | 캘린더 날짜표시, 이벤트 표시 |  |  |
