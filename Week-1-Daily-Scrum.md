@@ -35,4 +35,10 @@
 | --- | --- | --- | --- |
 | 강민지 | 통계 화면 UI 구현 | Hilt vs Koin 비교 |  |
 | 이규현 | 자산관리 화면 UI 구현 | Hilt vs Koin 비교,[jetpackcompose layout 학습](https://developer.android.com/codelabs/jetpack-compose-layouts?) |
-| 조민환 | 커스텀 캘린더 | LocalDate |
+| 조민환 | 커스텀 캘린더 | LocalDate |  K: 라이브러리 삭제로 인한 코드 전면 수정 구현 <br>P: midSdk 버전 26으로 올림<br>T: minSdk 올리는 이유, 다른 방법 |
+
+| 이름 | 오늘 할 일 | 추가 공부 | 회고 |
+| --- | --- | --- | --- |
+| 강민지 |  |  |  |
+| 이규현 |  |  |  |
+| 조민환 | 캘린더 날짜표시, 이벤트 표시 |  |  |
