@@ -10,4 +10,5 @@
 - [기술 공유](Dev-Wiki)
 
 # 📝 Plans
-- [DailySrcum 및 주간 계획](Daily-Scrum)
+- [1주차 DailyScrum](Week-1-Daily-Scrum)
+- [2주차 DailyScrum](Week-2-Daily-Scrum)
