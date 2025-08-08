@@ -1,4 +1,4 @@
-# 📅 Week 2 - Daily Scrum
+# 📅 Week 3 - Daily Scrum
 
 ## 🔖 기간
 2025.08.04 ~ 2025.08.08
