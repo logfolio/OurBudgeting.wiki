@@ -8,7 +8,7 @@
 
 # 🔧 Dev
 - [커스텀 캘린더](Custom-Calendar)
-- [Custom LineChart](Custom-LineChart)
+- [Custom LineChart (1주차 구현 데모)](Custom-LineChart)
 - [MPAndroidChart의 PieChart 분석기](MPAndroidChart-PieChart-Analysis)
 - [나만의 PieChart 만들기](Custom-PieChart)
 
