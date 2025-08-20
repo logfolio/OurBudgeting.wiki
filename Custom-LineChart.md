@@ -22,30 +22,54 @@
 0.
 <img width="773" height="788" alt="Image" src="https://github.com/user-attachments/assets/b838e84a-2a1f-475b-bebf-bec3de96de57" />
 
+
 - 실행된 MainActivity의 코드입니다. 데이터는pair<String,Float> 타입으로 dummy data를 생성하였습니다.
 - 화면은 전체를 차지하도록 구현하였습니다.
 
 1.
 <img width="650" height="400" alt="Image" src="https://github.com/user-attachments/assets/6cb3159f-d698-49a2-9ff7-7182816ae3b7" /> 
 
-- val spacing - 화면 바닥에서 부터 x축과 y축을 얼마나 떨어뜨릴 건지 정하는 변수입니다.
-- graphColor, transparentGraphColor 변수를 사용하여, 그래프 색상과 그래프를 채울 투명도가 적용된 색상을 적용합니다.
+```kotlin
+@Composable
+fun LineChart(
+    modifier: Modifier = Modifier,
+    line: LineChartConfig,
+    lineChartStyle: LineChartStyleConfig = LineChartStyleConfig()
+) {
+    val density = LocalDensity.current
+
+    val pointRadiusPx = with(density) { line.pointRadius.toPx() }
+    val graphStrokeWidthPx = with(density) { lineChartStyle.graphStrokeWidth.toPx() }
+
+    val upperValue = remember { (line.data.maxOfOrNull { it.y }?.plus(1))?.toInt() ?: 0 }
+    val lowerValue = remember { (line.data.minOfOrNull { it.y }?.minus(1)?.toInt() ?: 0) }
+```
+- `desity`는 화면 밀도를 나타내는 변수이고, 화면 밀도가 변화될때 마다 텍스트 크기를 픽셀값으로 변환하기 위해 사용됩니다. 밀도에 변화가 있을때, 차트의 라벨 텍스트의 설정인 Paint 객체가 초기화 됩니다. (성능 최적화를 위해)
+- `pointRadiusPx`,`graphStrokeWidthPx`포인트 반지름과 선 두께를 px 단위로 계산합니다.
 - upperValue,lowerValue 변수를 통하여 파라미터로 들어온 데이터의 최댓값,최솟값을 정합니다. plus 사용 이유는 너무 화면 끝에 닿지않게 하기 위한 여유 공간입니다.
-- desity는 화면 밀도를 나타내는 변수이고, 화면 밀도가 변화될때 마다 텍스트 크기를 픽셀값으로 변환하기 위해 사용됩니다. 밀도에 변화가 있을때, 차트의 라벨 텍스트의 설정인 Paint 객체가 초기화 됩니다. (성능 최적화를 위해)
+
 
 **알고 넘어가면 좋은 부분**
 Jetpack Compose의 Recomposition과 remember의 역할
-- 위에서 몇몇 변수에는 remember가 있고 없고의 차이가 있습니다.
-- Jetpack Compose에서 UI를 업데이트하는 핵심 메커니즘인 재구성은, 컴포저블 함수가 읽고 있는 상태(state 객체, 매개변수, compositionLocal을 통한 환경값)가 변경되거나, 해당 컴포저블을 호출하는 상위 컴포저블이 재구성될 때 발생합니다.
--  이는 마치 화면의 일부가 변하면 해당 부분만 효율적으로 다시 그려지는 과정과 같습니다.
--  그러나 컴포저블이 재구성될 때마다 그 내부의 모든 코드 라인이 처음부터 다시 실행되므로, 이 과정에서 성능 저하가 발생할 수 있는 지점들이 생깁니다. 이를 방지하고 효율성을 최적화하기 위해 remember 함수가 사용됩니다.
-- remember는 컴포저블이 재구성되더라도 특정 값을 기억하게 함으로써, 불필요한 계산이나 새로운 객체 생성을 방지합니다.
-- 이는 크게 세 가지 경우에 유용하게 쓰입니다.
-- 첫째, 데이터 목록에서 최대/최소값 계산이나 복잡한 UI 그리기 객체(Path, Paint 등) 생성과 같이 계산 비용이 많이 드는 작업의 결과를 기억하여 반복 계산을 막습니다.
-- 둘째, Color.Red.copy(alpha = 0.5f)와 같이 값이 동일하더라도 매번 새로운 인스턴스를 생성하는 객체의 경우, 동일한 객체를 재사용함으로써 메모리 사용을 효율화하고 가비지 컬렉션(GC) 부담을 줄입니다. 
-- 셋째, mutableStateOf(0)와 함께 사용되어 컴포저블의 생명 주기 동안 유지되어야 하는 동적인 상태 자체를 기억함으로써, 상태가 변경될 때마다 UI가 올바르게 업데이트되도록 합니다.
-- 반면에 50f나 Color.Cyan과 같은 하드코딩된 상수 값이나, LocalDensity.current처럼 항상 최신 환경 값을 가져와야 하는 경우에는 remember를 사용하지 않아도 됩니다. 상수 값은 애초에 변하지 않으므로 기억할 필요가 없으며, 환경 값은 실시간 반영이 중요하기 때문입니다. 
-- remember(key)와 같이 키를 명시적으로 지정하면, 해당 키의 값이 변경될 때만 remember 블록 내부의 계산이 다시 실행되도록 하여, data 변경으로 인해 컴포저블 전체가 재구성되더라도 density와 같은 특정 키가 변하지 않았다면 해당 remember 블록의 재계산을 건너뛰는 기능이 가능합니다.
+
+1. `Recomposition`과 `remember`의 작동 원리
+
+    - 위에서 몇몇 변수에는 remember가 있고 없고의 차이가 있습니다.
+    - Jetpack Compose에서 UI를 업데이트하는 핵심 메커니즘인 재구성은, 컴포저블 함수가 읽고 있는 상태(state 객체, 매개변수, compositionLocal을 통한 환경값)가 변경되거나, 해당 컴포저블을 호출하는 상위 컴포저블이 재구성될 때 발생합니다.
+    -  이는 마치 화면의 일부가 변하면 해당 부분만 효율적으로 다시 그려지는 과정과 같습니다.
+    -  그러나 컴포저블이 재구성될 때마다 그 내부의 모든 코드 라인이 처음부터 다시 실행되므로, 이 과정에서 성능 저하가 발생할 수 있는 지점들이 생깁니다. 이를 방지하고 효율성을 최적화하기 위해 remember 함수가 사용됩니다.
+    - remember는 컴포저블이 재구성되더라도 특정 값을 기억하게 함으로써, 불필요한 계산이나 새로운 객체 생성을 방지합니다.
+
+2. `remember`가 사용되는 경우
+
+    - 첫째, 데이터 목록에서 최대/최소값 계산이나 복잡한 UI 그리기 객체(Path, Paint 등) 생성과 같이 계산 비용이 많이 드는 작업의 결과를 기억하여 반복 계산을 막습니다.
+    - 둘째, Color.Red.copy(alpha = 0.5f)와 같이 값이 동일하더라도 매번 새로운 인스턴스를 생성하는 객체의 경우, 동일한 객체를 재사용함으로써 메모리 사용을 효율화하고 가비지 컬렉션(GC) 부담을 줄입니다. 
+    - 셋째, mutableStateOf(0)와 함께 사용되어 컴포저블의 생명 주기 동안 유지되어야 하는 동적인 상태 자체를 기억함으로써, 상태가 변경될 때마다 UI가 올바르게 업데이트되도록 합니다.
+
+3. `remember`를 사용하지 않는 경우
+
+    - 반면에 50f나 Color.Cyan과 같은 하드코딩된 상수 값이나, LocalDensity.current처럼 항상 최신 환경 값을 가져와야 하는 경우에는 remember를 사용하지 않아도 됩니다. 상수 값은 애초에 변하지 않으므로 기억할 필요가 없으며, 환경 값은 실시간 반영이 중요하기 때문입니다. 
+    - remember(key)와 같이 키를 명시적으로 지정하면, 해당 키의 값이 변경될 때만 remember 블록 내부의 계산이 다시 실행되도록 하여, data 변경으로 인해 컴포저블 전체가 재구성되더라도 density와 같은 특정 키가 변하지 않았다면 해당 remember 블록의 재계산을 건너뛰는 기능이 가능합니다.
 
 2.
 <img width="550" height="300" alt="Image" src="https://github.com/user-attachments/assets/4f898911-dbf4-4b7a-9313-9a4af074ec07" />
@@ -82,7 +106,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 
 
 
-4.
+2.
 
 <img width="550" height="284" alt="Image" src="https://github.com/user-attachments/assets/1f0fd06c-bc60-40b4-95e6-60c35227de81" />
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/de973e6c-fe45-4641-a45c-678a8bbadfe1" /> 
@@ -93,7 +117,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 - drawLine 이라는 함수를 통해서 그리드 선의 색상, 선의 시작과 끝 좌표, 선의 굵기를 정하여 실제 그리게 됩니다.
 
 
-5.
+3.
 
 <img width="550" height="257" alt="Image" src="https://github.com/user-attachments/assets/7555577a-2899-4fe5-8ded-cebb673a22b1" /> 
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/9e4cab5e-2be0-4cdd-83d8-843df07e53e6" />
@@ -101,7 +125,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 - 데이터를 순환하면서 순서와 간격을 곱한 만큼의 x좌표를 갖게 됩니다. 
 - 즉 (x*spacePerHour, ,0) 에서 (x*spacePerHour, height-spacing)까지 선을 그리게 됩니다.
 
-6.
+4.
 
 <img width="550" height="547" alt="Image" src="https://github.com/user-attachments/assets/3e117173-e14a-4ece-990f-557b715b9c91" />
 <img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/9e49f0c2-1185-41fb-a8b1-961ecc269b1a" /> 
@@ -114,7 +138,7 @@ Jetpack Compose의 Recomposition과 remember의 역할
 - 그러므로 선의 시작점과 연결될 좌표에 대한 정보는 모두 Path의 속성으로 저장 됩니다.
 - 위에서 정보가 담긴 Strokepath를 drawPath 함수의 매개변수로 넘겨주고, 선의 색상과 스타일을 정의해주면 실제 선이 그래프에 그려집니다.
 
-7.
+5.
 
 
 <img width="577" height="444" alt="Image" src="https://github.com/user-attachments/assets/e13cb6fd-b5ab-4c7a-9254-6d4e08ec7d98" />
